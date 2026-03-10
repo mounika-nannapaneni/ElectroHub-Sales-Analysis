@@ -1,4 +1,4 @@
-# ElectroHub Sales Data Analysis - Power BI Project
+# ElectroHub Sales Data Analysis
 
 ## Project Overview
 
