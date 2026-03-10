@@ -79,21 +79,5 @@ This dashboard answers the following business questions:
 
 ---
 
-## Repository Structure
-
-ElectroHub-Sales-Analysis-PowerBI
-│
-├── Data
-│   └── sales_data.csv
-
-├── PowerBI_Dashboard
-│   └── ElectroHub_Sales_Dashboard.pbix
-
-├── Documentation
-│   └── project_requirements.pptx
-
-└── README.md
-
----
 
 Skills: Power BI | DAX | Data Analysis | Data Visualization
